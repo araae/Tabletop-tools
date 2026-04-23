@@ -52,7 +52,11 @@ function doesStrikeHit(attack, ac) {
  * @returns {boolean} whether the strike is a critical hit
  */
 function doesStrikeCrit(attack, ac) {
-  // TODO
+  if (attack - ac >= 10) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -64,8 +68,10 @@ function doesStrikeCrit(attack, ac) {
  * @returns {number} total hit points after healing
  */
 function heal(maxHp, currentHp, healAmount) {
-  // TODO
+  const hp = currentHp + healAmount;
+  return hp > maxHp ? maxHp : hp;
 }
+//i was having some trouble with this one but the explanation in class helped so i followed it
 
 /**
  * When a character uses a skill they have proficiency in,
