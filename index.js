@@ -36,8 +36,13 @@ function isHidden(hiding, aware) {
  * @returns {boolean} whether the strike hits
  */
 function doesStrikeHit(attack, ac) {
-  // TODO
+  if (attack >= ac) {
+    return true;
+  } else {
+    return false;
+  }
 }
+//i first put AC and it didnt work haha
 
 /**
  * A strike is a critical hit if the attack value is at least
