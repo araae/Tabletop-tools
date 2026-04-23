@@ -154,7 +154,21 @@ function getRemainingHp(maxHp, currentHp, damage) {
  * @returns {boolean} whether the creature can see
  */
 function canSee(light, vision) {
-  // TODO
+  if (light === "bright") {
+    return true;
+  } else if (light === "dim") {
+    if (vision === "low-light" || vision === "dark") {
+      return true;
+    } else {
+      return false;
+    }
+  } else {
+    if (vision === "dark") {
+      return true;
+    } else {
+      return false;
+    }
+  }
 }
 
 /**
