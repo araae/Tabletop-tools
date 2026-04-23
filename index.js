@@ -114,7 +114,13 @@ function getProficiencyBonus(level, rank) {
  * @returns {number} the cover bonus to AC
  */
 function getCoverBonus(behindObstacle, takingCover) {
-  // TODO
+  if (behindObstacle === false) {
+    return 0;
+  } else if (takingCover === true) {
+    return 4;
+  } else {
+    return 2;
+  }
 }
 
 /**
